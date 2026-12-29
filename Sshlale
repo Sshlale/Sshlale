@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sshlale | Home</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Welcome to Sshlale</h1>
+    <p>Building a stronger digital future.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Sshlale</h2>
+      <p>
+        Welcome to our official website.
+        We are building a digital platform focused on
+        innovation, technology and opportunity.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sshlale. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
